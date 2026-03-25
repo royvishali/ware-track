@@ -1,0 +1,21 @@
+Layer 0 ('Layer 7 Outlines') - 165 shapes:
+Layer 1 ('Shape Layer 1') - 1 shapes:
+  Shape 0: RGB[56, 130, 142]
+Layer 2 ('Layer 6 Outlines') - 27 shapes:
+Layer 3 ('Layer 15 Outlines') - 9 shapes:
+Layer 4 ('Layer 14 Outlines') - 8 shapes:
+Layer 5 ('Layer 16 Outlines') - 9 shapes:
+Layer 6 ('Layer 5') - 0 shapes:
+Layer 7 ('Layer 4 Outlines') - 8 shapes:
+Layer 8 ('Layer 17 Outlines') - 9 shapes:
+Layer 9 ('Layer 13') - 0 shapes:
+Layer 10 ('Layer 12 Outlines') - 8 shapes:
+Layer 11 ('Layer 23 Outlines') - 1 shapes:
+Layer 12 ('Layer 22 Outlines') - 8 shapes:
+Layer 13 ('Layer 21 Outlines') - 1 shapes:
+Layer 14 ('Layer 20 Outlines') - 8 shapes:
+Layer 15 ('Layer 23 Outlines 2') - 1 shapes:
+Layer 16 ('Layer 22 Outlines 2') - 8 shapes:
+Layer 17 ('Layer 21 Outlines 2') - 1 shapes:
+Layer 18 ('Layer 20 Outlines 2') - 8 shapes:
+Layer 19 ('Layer 1 Outlines') - 19 shapes:

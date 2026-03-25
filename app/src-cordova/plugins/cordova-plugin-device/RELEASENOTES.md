@@ -206,6 +206,9 @@
 * [CB-5085](https://issues.apache.org/jira/browse/CB-5085) device.cordova returning wrong value
 * [CB-4915](https://issues.apache.org/jira/browse/CB-4915) Incremented plugin version on dev branch.
 
+</abs >
+
+
 ### 0.2.3 (Sept 25, 2013)
 * [CB-4889](https://issues.apache.org/jira/browse/CB-4889) bumping&resetting version
 * [windows8] commandProxy has moved

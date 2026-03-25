@@ -3,9 +3,7 @@
     <div v-show="!fab1 && !fab2 && !fab3 && !fab4" style="margin-top: -7%;" class="vc-tigger" @click="toggleVc">
       <div class="q-mb-xl" style="color: #4C5875;text-align: center;">
         <div style="font-weight: bold;font-size: 50px;letter-spacing: 10px;">WELCOME</div>
-        <div style="font-size: 18px;letter-spacing: 2px;">
-          {{ $t('index.index_title') }}
-        </div>
+        <div style="font-size: 20px; letter-spacing: 2px; margin-top: 10px;">Smart Warehouse Management System</div>
       </div>
       <div class="flex flex-center">
         <div id="lottie" style="width: 80%; max-width: 90%"></div>

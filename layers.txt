@@ -1,0 +1,21 @@
+Total layers: 20
+Layer 0: Name='Layer 7 Outlines', Type=4
+Layer 1: Name='Shape Layer 1', Type=4
+Layer 2: Name='Layer 6 Outlines', Type=4
+Layer 3: Name='Layer 15 Outlines', Type=4
+Layer 4: Name='Layer 14 Outlines', Type=4
+Layer 5: Name='Layer 16 Outlines', Type=4
+Layer 6: Name='Layer 5', Type=3
+Layer 7: Name='Layer 4 Outlines', Type=4
+Layer 8: Name='Layer 17 Outlines', Type=4
+Layer 9: Name='Layer 13', Type=3
+Layer 10: Name='Layer 12 Outlines', Type=4
+Layer 11: Name='Layer 23 Outlines', Type=4
+Layer 12: Name='Layer 22 Outlines', Type=4
+Layer 13: Name='Layer 21 Outlines', Type=4
+Layer 14: Name='Layer 20 Outlines', Type=4
+Layer 15: Name='Layer 23 Outlines 2', Type=4
+Layer 16: Name='Layer 22 Outlines 2', Type=4
+Layer 17: Name='Layer 21 Outlines 2', Type=4
+Layer 18: Name='Layer 20 Outlines 2', Type=4
+Layer 19: Name='Layer 1 Outlines', Type=4
